@@ -133,10 +133,6 @@ a.rpib-contact-email {
   font-size: 0.9rem;
 }
 
-.rpib-gallery-section .section-inner {
-  max-width: 100rem;
-}
-
 .rpib-table-wrapper {
   max-height: 70vh;
   overflow: auto;
